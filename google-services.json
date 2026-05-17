@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "878471174500",
+    "project_id": "earthecho-choices-for-tomorrow",
+    "storage_bucket": "earthecho-choices-for-tomorrow.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878471174500:android:0e1432506f97226e5f0271",
+        "android_client_info": {
+          "package_name": "com.example.earth_echo_choices_for_tomorrow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDS8hkOAi03HXQUwFjbzrJ3NqZJeE3WU0M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
